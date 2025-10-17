@@ -4,7 +4,7 @@ import threading
 import queue
 from ultralytics import YOLO
 
-RTSP_URL = "rtsp://1601mtr:!A2s3d4fZxcvbnm,@202.85.72.35:31554/Streaming/Channels/101"
+RTSP_URL = ""
 DEST = "onSite_images/"
 FRAME_SKIP = 5                  # Save every nth frame
 SITE_NAME = "testing"
@@ -68,3 +68,4 @@ if __name__ == "__main__":
     frame_queue.join()     # Wait for all frames to be saved
     cap.release()
     cv2.destroyAllWindows()
+
